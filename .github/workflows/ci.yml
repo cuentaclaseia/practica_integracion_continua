@@ -8,7 +8,7 @@ jobs:
 
         steps:
             - name: Checkout del repositorio
-              uses: actions/checkout@5
+              uses: actions/checkout@4
 
             - name: Configurar JDK
               uses: actions/setup-java@v5
