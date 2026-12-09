@@ -36,12 +36,12 @@ jobs:
                 javadoc -d docs -author -version fuentes/com/iescastelar/*.java
 
             - name:  Subir la documentación
-              uses:  actions/upload-pages-artifact@v5
+              uses:  actions/upload-pages-artifact@v4
               with:
                path: docs
 
             - name: Desplegar la documentación en Pages de GitHub
-              uses: actions/deploy-pages@v5
+              uses: actions/deploy-pages@v4
 
 
 
